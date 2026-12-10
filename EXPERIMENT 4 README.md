@@ -1,34 +1,34 @@
-EXPERIMENT NAME: GENEVA WHEEL ASSEMBLY USING CATIA 3DEXPERIENCE
-1. Aim
+# EXPERIMENT: GENEVA WHEEL MODELLING
 
-To design and assemble a Geneva wheel mechanism using CATIA 3DEXPERIENCE software.
+## 1. AIM
+To design and assemble a Geneva Wheel mechanism using CATIA Assembly Design in 3DEXPERIENCE software.
 
-2. Apparatus Required
-Computer or laptop.
-CATIA 3DEXPERIENCE software.
-Mouse and keyboard.
-Reference drawing/model.
-3. Procedure
-Open CATIA 3DEXPERIENCE software.
-Create a new part design.
-Sketch the Geneva wheel profile using the required dimensions.
-Create the slots and central hole using sketching and pocket operations.
-Design the driving wheel with the driving pin.
-Create the required supporting components.
-Apply suitable pad, pocket and other modelling operations.
-Open the Assembly Design workbench.
-Insert the Geneva wheel and driving wheel components.
-Position the components using suitable assembly constraints.
-Adjust the driving pin to engage with the slots of the Geneva wheel.
-Complete the assembly and save the final model.
-4. Result
+## 2. APPARATUS REQUIRED
+1. Computer or Laptop
+2. 3DEXPERIENCE Software
+3. CATIA Assembly Design Workbench
+4. CATIA Part Design Workbench
+5. Mouse and Keyboard
 
-Thus, the Geneva wheel assembly was successfully modelled using CATIA 3DEXPERIENCE software.
+## 3. PROCEDURE
+1. Open 3DEXPERIENCE software and select CATIA Assembly Design.
+2. Create a new assembly.
+3. Create or import the required Geneva wheel components.
+4. Model the Geneva wheel with the required slots and central hub.
+5. Create the driving crank and driving pin as separate components.
+6. Insert all the components into the assembly.
+7. Position the Geneva wheel and driving crank using assembly constraints.
+8. Align the driving pin with the slots of the Geneva wheel.
+9. Adjust the component positions to obtain the required assembly arrangement.
+10. Verify the alignment and positioning of all components.
+11. Complete the assembly and observe the final 3D model.
 
-5. Output Image
+## 4. RESULT
+Thus, the Geneva Wheel mechanism was successfully modelled and assembled using CATIA 3DEXPERIENCE software.
 
-<img width="1600" height="845" alt="exp4" src="https://github.com/user-attachments/assets/46c8aaa9-ee5d-4338-b420-b1895f5bef36" />
+## 5. OUTPUT IMAGE
+
+<img width="1600" height="845" alt="exp4" src="https://github.com/user-attachments/assets/1de832c7-44ab-41a6-b6c0-46dbcfb40110" />
 
 
-6. Google Drive Link
-
+## 6. GOOGLE DRIVE LINK
