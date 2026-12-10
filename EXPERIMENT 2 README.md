@@ -1,5 +1,5 @@
 
-# EXPERIMENT: PAD MODELLING
+# EXPERIMENT: SHAFT MODELLING
 
 ## 1. AIM
 To create a 3D mechanical component using the PAD feature in CATIA Generative Shape Design with 3DEXPERIENCE software.
