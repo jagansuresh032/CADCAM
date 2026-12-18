@@ -32,4 +32,4 @@ Thus, the 3D mechanical component was successfully modelled using the Sweep tech
 
 ## 6. GOOGLE DRIVE LINK
 
-
+https://drive.google.com/file/d/1yxsEcOB_yLT52AfWOW53UVwg1WumSaBr/view?usp=drive_link
