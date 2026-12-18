@@ -33,4 +33,4 @@ Thus, the shaft assembly was successfully modelled and assembled using CATIA 3DE
 
 
 ## 6. GOOGLE DRIVE LINK
-
+https://drive.google.com/file/d/1JNldowPO8Y_dCLaV4Rl6qMbs-cW4IEM9/view?usp=drive_link
