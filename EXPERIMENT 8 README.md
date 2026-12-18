@@ -31,4 +31,4 @@ Thus, the 3D drill model was successfully created using CATIA Generative Shape D
 
 
 ## 6. GOOGLE DRIVE LINK
-
+https://drive.google.com/file/d/1E10E76hIdUO5dOnS9cymWF9FsYflep6w/view?usp=drive_link
