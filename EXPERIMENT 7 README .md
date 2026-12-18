@@ -30,4 +30,4 @@ Thus, the 3D nozzle surface model was successfully created using CATIA Generativ
 
 
 ## 6. GOOGLE DRIVE LINK
-
+https://drive.google.com/file/d/1drwQD_1qCgec5F_U1dm3QGuaU59ifQWU/view?usp=drive_link
