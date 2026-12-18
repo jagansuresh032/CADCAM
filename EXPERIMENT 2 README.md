@@ -32,4 +32,4 @@ Thus, the 3D mechanical component was successfully modelled using the PAD and Po
 
 
 ## 6. GOOGLE DRIVE LINK
-
+https://drive.google.com/file/d/1qIczeUTn0p9RJq0HlmKrbkG8P-tuePZb/view?usp=drive_link
