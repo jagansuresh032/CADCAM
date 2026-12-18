@@ -30,4 +30,4 @@ Thus, the 3D wheel surface model was successfully created using CATIA Generative
 
 
 ## 6. GOOGLE DRIVE LINK
-
+https://drive.google.com/file/d/15OktGtcaBcbr8vjzaM5UV8TPWdp9NwuE/view?usp=drive_link
