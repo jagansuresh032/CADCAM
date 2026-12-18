@@ -31,3 +31,4 @@ Thus, the structural analysis of the simply supported beam was successfully perf
 
 
 ## 6. GOOGLE DRIVE LINK
+https://drive.google.com/file/d/1jF-4GEbVTeEKKRQ6jccMY95Gama74TNS/view?usp=drive_link
