@@ -30,3 +30,4 @@ Thus, the 3D stepped PAD model was successfully created using CATIA 3DEXPERIENCE
 
 
 ## 6. GOOGLE DRIVE LINK
+https://drive.google.com/file/d/1--uEXJ-LD0K3KPO8Z0Nm18rQX27BAi57/view?usp=drive_link
