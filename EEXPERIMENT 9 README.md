@@ -32,3 +32,4 @@ Thus, the structural analysis of the cantilever beam was successfully performed 
 
 
 ## 6. GOOGLE DRIVE LINK
+https://drive.google.com/file/d/1eoNVOS22EBZXmeTi3cZ9WLFJeRoLNq2W/view?usp=drive_link
